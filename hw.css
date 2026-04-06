@@ -1,0 +1,19 @@
+.profile{
+    display: flex;
+}
+
+.all{
+    margin: 10px;
+    height: 200px;
+    width: 200px;
+    border: 1px solid black;
+    margin-top: 150px;
+    border-radius: 10px;
+    box-shadow: 5px 5px 10px grey;
+}
+
+.all button{
+    margin: 50px ;
+    box-shadow: 5px 5px 10px grey;
+
+}
